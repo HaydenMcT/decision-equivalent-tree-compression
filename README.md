@@ -1,6 +1,6 @@
 # Compressing Collections of Trees with Decision Equivalence
 
-This repository hosts code to replicate the experiments in the NeurIPS 2026 paper *Compressing Collections of Trees with Decision Equivalence*.
+This repository hosts code to replicate the experiments in the NeurIPS 2026 paper [Compressing Collections of Trees with Decision Equivalence](https://arxiv.org/abs/2611.36758).
 Code is partly based on the codebase for the ICML 2025 paper [Leveraging Predictive Equivalence in Decision Trees](https://arxiv.org/abs/2506.14143).
 
 ## Environment
