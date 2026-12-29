@@ -58,7 +58,7 @@ easy_mask = var_counts <= 7
 hard_mask = var_counts > 7
 # plot dnf baseline
 plt.scatter(rset_size_no_na[easy_mask] * unique_rset_size_no_na[easy_mask], runtimes_no_na[easy_mask], label="QM Compression (each tree <8 unique splits)", color = 'green')
-plt.scatter(rset_size_no_na[hard_mask] * unique_rset_size_no_na[hard_mask], runtimes_no_na[hard_mask], label="QM Compression (some tree >8 unique splits)", color = 'purple')
+plt.scatter(rset_size_no_na[hard_mask] * unique_rset_size_no_na[hard_mask], runtimes_no_na[hard_mask], label="QM Compression (some tree >7 unique splits)", color = 'purple')
 plt.scatter(rset_size[~NA_mask] * unique_rset_size[~NA_mask], pd.Series(new_compression_time)[~NA_mask], color='tab:blue')
 legend = plt.legend(loc='lower right', fontsize='large')#(0.2, 0.5))
 texts = legend.get_texts()
